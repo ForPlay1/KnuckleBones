@@ -1,0 +1,1 @@
+You definetely know game "Cult of the Lamb". So you should remember mini-game "KnuckleBones" from it, where you fight Ratau and other characters. I remade this game on Python using library PyGame. In case you didn't know, here is the rules: <Coming soon..>
